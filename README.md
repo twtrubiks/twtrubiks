@@ -4,11 +4,11 @@
 
 - 🔭 I'm a backend developer
 - 🌱 I like to learn new knowledge, especially python and linux
-- 👯 Coding is my live
+- 👯 Coding is my life
 - 🥅 Hope to contribute to society through coding
 - ⚡  What I write is not a code, but a dream
 - 📺 I make development and tech tutorials on [YouTube](https://www.youtube.com/user/blue524326)
-- 🔭 My CV - https://www.cakeresume.com/blue555236sa56
+- 🔭 My CV - https://www.cake.me/resumes/blue555236sa56
 
 ### 🙋‍♂️ Connect with me:
 
@@ -77,7 +77,7 @@ height="30"/></a>
 ## 📈 Github Stats
 
 <p align="left">
-  <img align="left" alt="twtrubiks's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=twtrubiks&show_icons=true&hide_border=true" />
+  <img align="left" alt="twtrubiks's GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=twtrubiks&show_icons=true&hide_border=true" />
 </p>
 
 [youtube]: https://www.youtube.com/user/blue524326
